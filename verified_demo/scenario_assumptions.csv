@@ -1,0 +1,4 @@
+scenario,weight,pd_multiplier,lgd_multiplier,recovery_multiplier
+base,0.6,1.0,1.0,1.0
+upside,0.2,0.75,0.9,1.0
+downside,0.2,1.4,1.15,0.8

@@ -1,0 +1,9 @@
+{
+  "routing_approve": 0.06,
+  "routing_decline": 0.14,
+  "routing_basis": "illustrative_not_empirically_optimised",
+  "two_zone_min_cost_threshold": 0.09703517587939699,
+  "FN_cost_assumption": 10,
+  "FP_cost_assumption": 1,
+  "score_horizon": "organiser_TARGET_not_validated_12m_PD"
+}

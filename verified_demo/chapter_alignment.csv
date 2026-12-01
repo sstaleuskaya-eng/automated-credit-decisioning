@@ -1,0 +1,11 @@
+chapter,implementation,artifact,limitation
+2.3,Home Credit либо явно demo,data_source,Home Credit TARGET не объявлен 12m default
+2.7,Реальное временное разбиение только с date/label_end,split_membership.csv,"Без дат — stratified, не OOT"
+3.7,LR+WoE/RF/XGB+TPE,model_metrics.csv,Числа в рукописи заменить фактическими
+4.2,Пороги 0.5/1.5/4/10/20/40 процентов,rating_test_distribution.csv,Калибровка TARGET не тождественна калибровке IFRS PD
+4.4-4.5,Исторические годовые counts либо demo,cumulative_pd.csv,Матрица не строится из одного application_train
+5,Годовая учебная ECL-модель,ecl_base_contracts.csv,Не полноценный IFRS 9 engine; POCI не поддержан
+6,Чувствительность PD/LGD/взысканий,ecl_by_stage.csv,Нет спутниковых макромоделей/прогноза капитала
+7.8,Локальный Decision Engine,decision_examples.json,Не LOS/API; нет гарантии 3-15 секунд
+8,Архитектура не реализована этим скриптом,manifest.json,Нет Airflow/MLflow/онлайн feature store
+9,NPV по входным потокам,economic_metrics.json,Не оценка причинного эффекта внедрения

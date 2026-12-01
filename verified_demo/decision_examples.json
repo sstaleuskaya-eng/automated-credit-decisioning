@@ -1,0 +1,158 @@
+[
+  {
+    "verdict": "MANUAL REVIEW",
+    "reason_codes": [
+      "PD_GRAY_ZONE"
+    ],
+    "pd_score": 0.10082633612207584,
+    "rating": "R5",
+    "ecl": null,
+    "ecl_status": "not_computed_without_contract_and_validated_risk_inputs",
+    "credit_terms": null,
+    "explanation": {
+      "method": "exact_linear_contributions",
+      "scale": "calibrated_log_odds",
+      "top_factors": [
+        {
+          "feature": "NAME_INCOME_TYPE",
+          "value": -0.08256581426349135
+        },
+        {
+          "feature": "CURRENT_JOB_AGE_RATIO",
+          "value": -0.059329947727523
+        },
+        {
+          "feature": "DAYS_BIRTH",
+          "value": -0.04452632712296395
+        },
+        {
+          "feature": "DAYS_EMPLOYED",
+          "value": -0.030526908855818182
+        },
+        {
+          "feature": "ANNUITY_ANNUAL_INCOME_RATIO",
+          "value": 0.025603507065436206
+        }
+      ]
+    },
+    "audit": [
+      {
+        "step": "schema_validation",
+        "utc": "2026-11-24T08:33:41.493542+00:00",
+        "missing_fields": []
+      },
+      {
+        "step": "score_and_route",
+        "utc": "2026-11-24T08:33:41.501767+00:00",
+        "reason_codes": [
+          "PD_GRAY_ZONE"
+        ]
+      }
+    ],
+    "latency_ms": 8.268819000022631
+  },
+  {
+    "verdict": "MANUAL REVIEW",
+    "reason_codes": [
+      "PD_GRAY_ZONE"
+    ],
+    "pd_score": 0.11239045239819137,
+    "rating": "R5",
+    "ecl": null,
+    "ecl_status": "not_computed_without_contract_and_validated_risk_inputs",
+    "credit_terms": null,
+    "explanation": {
+      "method": "exact_linear_contributions",
+      "scale": "calibrated_log_odds",
+      "top_factors": [
+        {
+          "feature": "AMT_INCOME_TOTAL",
+          "value": -0.08951335098310625
+        },
+        {
+          "feature": "NAME_INCOME_TYPE",
+          "value": -0.08256581426349135
+        },
+        {
+          "feature": "EXT_SOURCE_MEAN",
+          "value": 0.0538339153682011
+        },
+        {
+          "feature": "EXT_SOURCE_2",
+          "value": 0.0538339153682011
+        },
+        {
+          "feature": "DAYS_EMPLOYED",
+          "value": 0.049769182633339744
+        }
+      ]
+    },
+    "audit": [
+      {
+        "step": "schema_validation",
+        "utc": "2026-11-24T08:33:41.501904+00:00",
+        "missing_fields": []
+      },
+      {
+        "step": "score_and_route",
+        "utc": "2026-11-24T08:33:41.510189+00:00",
+        "reason_codes": [
+          "PD_GRAY_ZONE"
+        ]
+      }
+    ],
+    "latency_ms": 8.319958000015504
+  },
+  {
+    "verdict": "DECLINE",
+    "reason_codes": [
+      "PD_ABOVE_DECLINE"
+    ],
+    "pd_score": 0.15446036668911592,
+    "rating": "R5",
+    "ecl": null,
+    "ecl_status": "not_computed_without_contract_and_validated_risk_inputs",
+    "credit_terms": null,
+    "explanation": {
+      "method": "exact_linear_contributions",
+      "scale": "calibrated_log_odds",
+      "top_factors": [
+        {
+          "feature": "EXT_SOURCE_MEAN",
+          "value": 0.1601875618608306
+        },
+        {
+          "feature": "EXT_SOURCE_2",
+          "value": 0.1601875618608306
+        },
+        {
+          "feature": "DAYS_BIRTH",
+          "value": -0.08551621680863512
+        },
+        {
+          "feature": "NAME_INCOME_TYPE",
+          "value": 0.07888447175088385
+        },
+        {
+          "feature": "AMT_INCOME_TOTAL",
+          "value": 0.01712629848520549
+        }
+      ]
+    },
+    "audit": [
+      {
+        "step": "schema_validation",
+        "utc": "2026-11-24T08:33:41.510313+00:00",
+        "missing_fields": []
+      },
+      {
+        "step": "score_and_route",
+        "utc": "2026-11-24T08:33:41.518482+00:00",
+        "reason_codes": [
+          "PD_ABOVE_DECLINE"
+        ]
+      }
+    ],
+    "latency_ms": 8.20297299998174
+  }
+]
