@@ -1,0 +1,29 @@
+test_cashflow_npv_not_undiscounted (test_credit_risk.CreditTests.test_cashflow_npv_not_undiscounted) ... ok
+test_counts_and_absorbing_default (test_credit_risk.CreditTests.test_counts_and_absorbing_default) ... ok
+test_ecl_stage3_not_probability_threshold (test_credit_risk.CreditTests.test_ecl_stage3_not_probability_threshold) ... ok
+test_employment_anomaly (test_credit_risk.CreditTests.test_employment_anomaly) ... ok
+test_linear_explanation_and_missing_decision (test_credit_risk.CreditTests.test_linear_explanation_and_missing_decision) ... ok
+test_pd_identities_and_long_horizon (test_credit_risk.CreditTests.test_pd_identities_and_long_horizon) ... ok
+test_probability_weighted_ecl (test_credit_risk.CreditTests.test_probability_weighted_ecl) ... ok
+test_rating_boundaries (test_credit_risk.CreditTests.test_rating_boundaries) ... ok
+test_split_disjoint (test_credit_risk.CreditTests.test_split_disjoint) ... ok
+test_stage3_missing_recovery_fails (test_credit_risk.CreditTests.test_stage3_missing_recovery_fails) ... ok
+test_stress_stochasticity (test_credit_risk.CreditTests.test_stress_stochasticity) ... ok
+test_temporal_split_matured_labels (test_credit_risk.CreditTests.test_temporal_split_matured_labels) ... ok
+test_woe_unknowns_and_nan (test_credit_risk.CreditTests.test_woe_unknowns_and_nan) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.253s
+
+OK
+
+FINAL CLI SMOKE TEST (synthetic only; no XGBoost/Optuna/SHAP):
+                    model  n_test  event_rate  ROC_AUC     Gini       KS    Brier  LogLoss
+                   LR_WoE     500       0.112 0.514016 0.028032 0.091860 0.099988 0.353212
+      LR_WoE_uncalibrated     500       0.112 0.514016 0.028032 0.091860 0.102021 0.363152
+             RandomForest     500       0.112 0.577461 0.154923 0.162645 0.098828 0.347154
+RandomForest_uncalibrated     500       0.112 0.577461 0.154923 0.162645 0.100266 0.350848
+Completed: /tmp/credit_revision_zvfablgb/verified_demo. Source: EXPLICIT_SYNTHETIC_DEMO
+
+INPUT-SCHEMA CLI INTEGRATION TEST: PASS
+Temporary generated application fixture (NOT real Home Credit), explicit transition/portfolio/scenario/cashflow CSVs. XGBoost/Optuna/SHAP skipped.
